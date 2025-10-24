@@ -1,34 +1,114 @@
-# Gradle files
+# Generic .gitignore suitable for most projects.
+# Edit or add entries specific to your language / framework as needed.
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependency directories
+node_modules/
+.pnpm-store/
+.bower_components/
+
+# Python virtual envs & bytecode
+venv/
+.env/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Java / JVM
+*.class
+*.jar
+*.war
+*.ear
+target/
+out/
+
+# Gradle
 .gradle/
 build/
 
-# Local configuration file (sdk path, etc)
-local.properties
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
 
-# Log/OS Files
-*.log
+# C/C++ / compiled objects
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+# Common build/dist folders
+dist/
+release/
+bin/
+obj/
 
-# IntelliJ
-*.iml
+# IDEs and editors
+.vscode/
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 
-# Keystore files
+# Archives and packages
+*.zip
+*.tar.gz
+*.tgz
+*.7z
+
+# Secrets / keys / credentials
+*.pem
+*.key
+*.p12
 *.jks
 *.keystore
-
-# Google Services (e.g. APIs or Firebase)
+*.crt
+*.pfx
+.env.local
+.env.*.local
+secrets/
+credentials.json
 google-services.json
 
-# Android Profiling
-*.hprof
+# Container / virtualization
+docker-compose.override.yml
+.env.docker
+.vagrant/
+
+# Misc
+coverage/
+.cache/
+.cache-loader/
+.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.idea/
+*.log
+
+# Temporary files
+*~
+*.swp
+.lock-wscript
+.lock
+npm-debug.log*
+yarn-debug.log*
